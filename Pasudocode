@@ -1,0 +1,43 @@
+Section 1: Pseudocode Problems
+Problem PC-1: Prime Number Checker
+
+ALGORITHM isPrime(N)
+    INPUT: Positive integer N > 1
+    OUTPUT: "Prime" or "Not Prime"
+
+    IF N <= 1 THEN
+        RETURN "Not Prime"
+    END IF
+
+    FOR i FROM 2 TO SQRT(N) DO
+        IF N MOD i == 0 THEN
+            RETURN "Not Prime"
+        END IF
+    END FOR
+
+    RETURN "Prime"
+END ALGORITHM
+
+-------------------------------------------------------------------
+
+Problem PC-2: Number Digit Reversal
+
+ALGORITHM reverseNumber(N)
+    INPUT: Integer N
+    OUTPUT: Reversed integer
+
+    SET reversedNum = 0
+    SET temp = N
+
+    WHILE temp > 0 DO
+        SET digit = temp MOD 10
+        SET reversedNum = (reversedNum * 10) + digit
+        SET temp = temp / 10     // Integer division
+    END WHILE
+
+    RETURN reversedNum
+END ALGORITHM
+
+
+---------------------------------------------------------------------
+
